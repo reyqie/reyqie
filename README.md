@@ -83,6 +83,12 @@ I'm passionate about building modern web applications with **Laravel** and cross
 
 ---
 
+## 🛠️ Wakatime Statistics
+
+<figure><embed src="https://wakatime.com/share/@0e02198b-c665-4ed6-8d02-7c8fad667038/c5505f40-f9ba-4ff7-bcbb-c06fb904bad2.svg"></embed></figure>
+
+---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
