@@ -86,7 +86,7 @@ I'm passionate about building modern web applications with **Laravel** and cross
 ## 🛠️ WakaTime Statistics
 
 <p align="center">
-  <a href="https://wakatime.com/share/@0e02198b-c665-4ed6-8d02-7c8fad667038/6bd03a43-dcab-4a71-979c-818e1251c6d9" target="_blank">
+  <a href="https://wakatime.com/@0e02198b-c665-4ed6-8d02-7c8fad667038" target="_blank">
     <img
       src="https://wakatime.com/share/@0e02198b-c665-4ed6-8d02-7c8fad667038/6bd03a43-dcab-4a71-979c-818e1251c6d9.svg"
       alt="Reyhan's WakaTime Language Statistics"
