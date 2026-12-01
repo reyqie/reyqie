@@ -86,6 +86,15 @@ I'm passionate about building modern web applications with **Laravel** and cross
 ## 🛠️ Wakatime Statistics
 
 <!--START_SECTION:waka-->
+
+```txt
+From: 23 November 2026 - To: 30 November 2026
+
+Total Time: 0 secs
+
+No activity tracked
+```
+
 <!--END_SECTION:waka-->
 
 ---
