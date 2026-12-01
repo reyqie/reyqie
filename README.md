@@ -83,28 +83,26 @@ I'm passionate about building modern web applications with **Laravel** and cross
 
 ---
 
-## 🛠️ Wakatime Statistics
+## 🛠️ WakaTime Statistics
 
-<!--START_SECTION:waka-->
+<p align="center">
+  <a href="https://wakatime.com/share/@0e02198b-c665-4ed6-8d02-7c8fad667038/6bd03a43-dcab-4a71-979c-818e1251c6d9" target="_blank">
+    <img
+      src="https://wakatime.com/share/@0e02198b-c665-4ed6-8d02-7c8fad667038/6bd03a43-dcab-4a71-979c-818e1251c6d9.svg"
+      alt="Reyhan's WakaTime Language Statistics"
+      width="100%"
+    />
+  </a>
+</p>
 
-```txt
-From: 23 November 2026 - To: 30 November 2026
+<p align="center">
+  <i>Click the chart to explore my coding statistics on WakaTime.</i>
+</p>
 
-Total Time: 0 secs
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
 
 ---
 
 ## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=reyqie&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Reyhan's GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reyqie&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=reyqie&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
